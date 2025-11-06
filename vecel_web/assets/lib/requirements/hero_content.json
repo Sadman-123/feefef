@@ -1,0 +1,7 @@
+{
+  "hero_content": {
+    "title": "string",
+    "subtitle": "string",
+    "backgroundImage": "string (image URL)"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "bookings": [
+    {
+      "id": "string (auto-generated)",
+      "packageId": "string",
+      "packageType": "tour|visa",
+      "customerInfo": {
+        "name": "string",
+        "email": "string",
+        "phone": "string",
+        "message": "string"
+      },
+      "contactPreferences": {
+        "whatsapp": "boolean",
+        "email": "boolean",
+        "phone": "boolean"
+      },
+      "status": "pending|confirmed|completed|cancelled",
+      "createdAt": "timestamp"
+    }
+  ]
+}

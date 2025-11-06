@@ -1,0 +1,12 @@
+{
+  "company_info": {
+    "logoUrl": "string (image URL)",
+    "about": "string (multiline text)",
+    "whatsappNumber": "string",
+    "gmail": "string",
+    "address": "string",
+    "facebook": "string (URL)",
+    "instagram": "string (URL)",
+    "youtube": "string (URL)"
+  }
+}

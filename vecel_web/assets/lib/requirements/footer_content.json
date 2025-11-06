@@ -1,0 +1,19 @@
+{
+  "footer_content": {
+    "companyDescription": "string",
+    "contactInfo": {
+      "phone": "string",
+      "email": "string",
+      "address": "string"
+    },
+    "socialMedia": {
+      "facebook": "string (URL)",
+      "instagram": "string (URL)",
+      "youtube": "string (URL)",
+      "whatsapp": "string (URL)"
+    },
+    "paymentMethods": ["string array of payment method names"],
+    "affiliations": ["string array of organization names"],
+    "newsletterText": "string"
+  }
+}

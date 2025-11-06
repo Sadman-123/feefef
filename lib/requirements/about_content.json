@@ -1,0 +1,8 @@
+{
+  "about_content": {
+    "title": "string",
+    "subtitle": "string",
+    "description": "string (multiline text)",
+    "companyLogo": "string (image URL)"
+  }
+}

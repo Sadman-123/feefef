@@ -1,0 +1,14 @@
+{
+  "exclusive_offers": [
+    {
+      "id": "string",
+      "type": "tour|visa",
+      "title": "string",
+      "image": "string (image URL)",
+      "price": "number",
+      "location": "string",
+      "duration": "string",
+      "description": "string (optional)"
+    }
+  ]
+}

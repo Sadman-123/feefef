@@ -1,0 +1,11 @@
+{
+  "newsletter_subscriptions": [
+    {
+      "id": "string (auto-generated)",
+      "email": "string",
+      "isActive": "boolean",
+      "subscribedAt": "timestamp",
+      "unsubscribedAt": "timestamp (optional)"
+    }
+  ]
+}

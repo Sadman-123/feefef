@@ -1,0 +1,16 @@
+{
+  "destinations": [
+    {
+      "id": "number",
+      "name": "string",
+      "location": "string",
+      "image": "string (image URL)",
+      "description": "string",
+      "fullDescription": "string",
+      "highlights": ["string array"],
+      "duration": "string",
+      "price": "string",
+      "rating": "number (1-5)"
+    }
+  ]
+}

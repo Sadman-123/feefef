@@ -1,0 +1,14 @@
+{
+  "visa_packages": [
+    {
+      "id": "string",
+      "visaName": "string",
+      "visaType": "string",
+      "price": "number",
+      "image": "string (image URL)",
+      "processingTime": "string",
+      "requirements": ["string array"],
+      "description": "string"
+    }
+  ]
+}
